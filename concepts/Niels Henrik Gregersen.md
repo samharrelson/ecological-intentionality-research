@@ -5,6 +5,10 @@ tags:
 ---
 I turn to Niels Henrik Gregersen for the questions of evolutionary suffering, the cross and *deep incarnation*. His work raises a theological question that my black walnut encounters cannot answer on their own: how might Christian theology speak about God's relation to vulnerable biological life without interpreting creaturely suffering as deserved punishment or making suffering itself a necessary good?
 
+## November 28: the lives that sustain a celebration
+
+In [The Tree We Brought Inside](../field-notes/2026-11-28%20-%20The%20Tree%20We%20Brought%20Inside.md), I return to Gregersen's 2015 introduction, C2, which includes trees, growth and decay within the biological conditions shared through the incarnation. His opening distinction, attributed to Richard Bauckham, preserves the difference between Christ's presence in, with and for creatures and incarnation as everything. I propose that participation in Christ can form celebrants willing to investigate and respond to the costs of their joy. The fir's cutting doesn't become sacred or equivalent to Christ's death through that comparison.
+
 I read Gregersen as a theological interlocutor whose account has to stand on its own warrants alongside my descriptions of the walnut encounter. The existence of decay, broken branches, and other ecological losses does not establish that any individual creature experiences pain, or that God suffers with it.
 
 ## November 23: incarnation and final fulfillment

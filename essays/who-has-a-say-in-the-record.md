@@ -10,8 +10,6 @@ tags:
   - public-scholarship
   - argumentative-genealogy
 ---
-# Who Has a Say in the Record
-
 *Argumentative Genealogy and Reusable Revision in Ecological Inquiry*
 
 *November 27, 2026 · Working essay · Version 1*

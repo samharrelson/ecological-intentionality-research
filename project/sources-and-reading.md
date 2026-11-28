@@ -35,6 +35,10 @@ Browse by tag: #brentano · #husserl · #edithstein · #MerleauPonty · #melanie
 
 Thinker links are used selectively in sit notes only when a thinker is actually shaping, challenging, or revising the interpretation. The broader bibliography remains here even when a source has not yet earned an active role in a field note.
 
+## November 28: living form, cultural significance and celebration
+
+In [The Tree We Brought Inside](../field-notes/2026-11-28%20-%20The%20Tree%20We%20Brought%20Inside.md), Husserl's *Ideas II* §50 gives me the strongest account of useful objects, commodities and works entering further conduct. Stein's *Finite and Eternal Being*, IV §4, 264–265, distinguishes living individuality and self-formation within her account of received being. Kimmerer's “The Honorable Harvest” (*Braiding Sweetgrass*, 176–183) presses my questions about taking, reciprocity and nonhuman kin. I return to Gregersen's 2015 introduction, C2, and Moltmann's *God in Creation*, XI, 285–287, for the theological question of shared material existence and joy; Bonaventure's *The Soul's Journey into God*, II §§11–12, 75–76, gives the comparison of the creature and the signs I hang on it another dimension. Acts 5:30 and Revelation 22:2 use ξύλον in distinct settings, and Philippians 2:1–11 grounds my question about the celebrant's humility rather than a settled gloss of ἁρπαγμός. These selected passages inform the comparison; I haven't finished the broader reading or established a verdict on the fir's cultivation.
+
 ## Foundations: Comps I
 
 The first comprehensive examination developed ecological intentionality through phenomenology, metaphysics, organismic form, and cruciform perception. These texts established much of the vocabulary that the present field notes are now testing in practice.

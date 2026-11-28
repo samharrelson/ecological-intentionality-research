@@ -5,6 +5,8 @@ tags:
 ---
 Robin Wall Kimmerer enters these Field Notes through gift, reciprocity, gratitude, animacy, responsibility, and the practice of learning from plants. Her work is especially important for testing whether ethical obligation must wait for a prior proof of nonhuman agency, or whether practices of gratitude, reciprocity, language, and care already shape how relation becomes intelligible.
 
+**November 28: buying and receiving.** In [The Tree We Brought Inside](../field-notes/2026-11-28%20-%20The%20Tree%20We%20Brought%20Inside.md), I ask what reciprocity could require after buying a Fraser fir. The Honorable Harvest (*Braiding Sweetgrass*, Milkweed, 2013, 176–183) concerns accountability to beings regarded as kin, including the difficult case where taking has no evident mutual benefit. A sale doesn't settle those relationships. I want to learn the farm's history and practices before judging the choices available to me, without converting Kimmerer's situated Indigenous ethic into a retail certification procedure.
+
 Her role here is not to supply an Indigenous ethical supplement to a phenomenology whose basic terms are already settled. Kimmerer writes from Potawatomi traditions as well as botanical science, and those situated modes of knowledge need to remain visible rather than being translated into a generic vocabulary of relationality.
 
 ## Works in this project
