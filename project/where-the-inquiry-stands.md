@@ -3,6 +3,16 @@ description: I set out the current argument, its strongest comparisons and the q
 ---
 *Updated November 28, 2026 · Black Walnut Field Notes · An argument in progress*
 
+## The inquiry at a glance
+
+I'm developing ecological intentionality as an account of how living relationships form capacities for attention and judgment, help specify particular undertakings, and bear on what would fulfill them. The dated encounters support bounded histories of changed perception, reported learning and practical revision. They do not by themselves establish a new basic structure of consciousness or ecological benefit.
+
+The philosophical task is to explain what this connected account adds to strong existing explanations, including Husserl's motivated intentionality, Stein's living forms, Merleau-Ponty's flesh and Bateson's learning. The Ecology of the Cross has a distinct burden: to argue for creaturely participation and communal responsibility through theological sources while confronting power, suffering and the costs borne by others. My November 30 constructive statement is the next opportunity to bring these claims and limits together.
+
+For the method, start with [a worked correction](../method/argumentative-genealogy-in-practice.md) and [the reusable template](../method/argument-revision-template.md). The detailed argument and dated developments below remain part of the record.
+
+## Latest development
+
 In [The Tree We Brought Inside](../field-notes/2026-11-28%20-%20The%20Tree%20We%20Brought%20Inside.md), I bring the walnut into comparison with a Fraser fir we bought for Christmas. Cutting has interrupted the fir's development as a rooted whole, but its changing condition can still require a response. This helps me distinguish a being's biological history, continuing development, cultural significance and the conditions of a particular undertaking. The comparison asks what the independently developing organism contributes beyond the responsiveness that Husserl's account of cultural objects and practical motivation can already describe. I've also begun a more definite inquiry into the origins of the fir and the responsibilities of a celebration; its outcome remains open.
 
 I've been returning regularly to a black walnut in Spartanburg, South Carolina, keeping dated recordings, observations, photographs and research notes. The practice began with a phenomenological question about how another living being appears. It has opened a further question about **how the world participates in the directedness of individual and communal consciousness**. I want to explain how independent lives and material processes shape what I notice, imagine, judge and undertake, and how their continuing conditions bear on the fulfillment or correction of a purpose.

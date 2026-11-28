@@ -24,6 +24,8 @@ This file documents the only Obsidian sources that the automated exporter is all
 | `Public/Tracking/How the Inquiry Developed.md` | `project/how-the-inquiry-developed.md` |
 | `Public/Tracking/Sources & Reading.md` | `project/sources-and-reading.md` |
 | `Public/Tracking/About the Practice.md` | `method/about-the-practice.md` |
+| `Public/Tracking/Argumentative Genealogy in Practice.md` | `method/argumentative-genealogy-in-practice.md` |
+| `Public/Tracking/Argument Revision Template.md` | `method/argument-revision-template.md` |
 | `Public/Tracking/Sit Template.md` | `method/sit-template.md` |
 
 The Essays entries are an **individual-file allowlist**, not a wildcard on `Public/Tracking/Essays`. Each new essay requires explicit approval for public release and its own entry in this map and the exporter. An entry prepares export eligibility; it does not establish that website publication has happened. Publish the reviewed public source and verify its served website version before running the export.
@@ -45,6 +47,8 @@ Only allowlisted public notes can become navigable GitHub links. Wikilinks whose
 The inquiry overview and research history are separate, explicit source entries. Links between them and heading-level navigation become GitHub Markdown links. The overview's spoken introduction stays on the public website: its media attachment is **not copied** to GitHub, but the exported note links to the hosted recording and includes its public transcript.
 
 ## Website preview metadata
+
+The two methodology resources were individually approved on November 28, 2026. Their stable website routes are `/method/argumentative-genealogy-in-practice` and `/method/argument-revision-template`. These exact mappings do not authorize a methodology-folder wildcard or any private working draft. Verify each served page before export.
 
 Website preview properties, including `cover` and `image`, are removed from exported frontmatter. Their values may name attachments outside the public source tree. The selected website image remains on the published site; GitHub receives the public note's descriptive metadata and a link to its illustrated page. The privacy guard continues to reject private attachment paths.
 

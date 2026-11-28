@@ -2,19 +2,21 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23176757.svg)](https://doi.org/10.5281/zenodo.23176757)
 
-An ongoing inquiry into ecology, phenomenology, spirituality, and religion by Sam Harrelson, PhD student at the California Institute of Integral Studies (CIIS).
+An ongoing inquiry into ecology, phenomenology, spirituality, and religion by Sam Harrelson, doctoral student at the California Institute of Integral Studies (CIIS).
 
 I'm interested in how living relationships shape what we notice, remember, value, intend, and undertake. Much of this research develops through repeated encounters with a black walnut tree in Spartanburg, South Carolina, alongside philosophical and theological reading.
 
 This repository is also an experiment in open, versioned scholarship. I want to make the development of an argument available for examination alongside its conclusions.
 
-**[Visit ecologicalintentionality.org](https://ecologicalintentionality.org)** · [Subscribe to Field Notes](https://samharrelson.github.io/ecological-intentionality-research/sits.xml)
+**[Visit ecologicalintentionality.org](https://ecologicalintentionality.org)** · [Subscribe to Field Notes](https://samharrelson.github.io/ecological-intentionality-research/) · [Direct RSS XML](https://samharrelson.github.io/ecological-intentionality-research/sits.xml)
 
 ## Research methodology
 
 How can we make the development of scholarly thought visible, accountable, and useful to other researchers?
 
 My approach brings phenomenological field practice, philosophical argument, theological inquiry, and digital research tools into conversation.
+
+A sit is a recurring recorded field encounter. I discuss research preparation, digital tools, and scholarly responsibility in [About the Practice](method/about-the-practice.md).
 
 The research follows a recurring sequence:
 
@@ -26,9 +28,11 @@ I describe this developing approach as *argumentative genealogy*: an attempt to 
 
 For graduate students exploring methodology, comprehensive examinations, dissertation research, or digital scholarship, I recommend beginning with:
 
-- [**Who Has a Say in the Record: Argumentative Genealogy and Reusable Revision in Ecological Inquiry**](essays/who-has-a-say-in-the-record.md) — My working methods essay.
-- [About the Practice](method/about-the-practice.md) — Methodological influences, research practices, and the limits of the public record.
-- [Research Roadmap](RESEARCH-ROADMAP.md) — An example of organizing research questions, objections, evidence, and completion criteria through GitHub.
+- [**Who Has a Say in the Record: Argumentative Genealogy and Reusable Revision in Ecological Inquiry**](essays/who-has-a-say-in-the-record.md): my working methods essay.
+- [Argumentative Genealogy in Practice](method/argumentative-genealogy-in-practice.md): a worked example with preserved sources.
+- [Argument Revision Template](method/argument-revision-template.md): a reusable record for research in other disciplines.
+- [About the Practice](method/about-the-practice.md): methodological influences, research practices, and the limits of the public record.
+- [Research Roadmap](RESEARCH-ROADMAP.md): an example of organizing research questions, objections, evidence, and completion criteria through GitHub.
 
 I'm interested in whether these practices might be adapted by researchers working with different subjects, disciplines, and methodological traditions.
 
@@ -60,7 +64,7 @@ This repository contains deliberately selected public materials. Private journal
 
 I welcome thoughtful criticism, source suggestions, methodological conversations, and explorations of how these practices might serve other research projects.
 
-[Contributing](CONTRIBUTING.md) · [Citation](CITATION.cff) · [Licensing](LICENSE.md) · [Publication Workflow](SETUP.md) · [Research Board](https://github.com/users/samharrelson/projects/1/views/4)
+[Contributing](CONTRIBUTING.md) · [Citation](CITATION.cff) · [Licensing](LICENSE.md) · [Publication Workflow](SETUP.md) · [Research Board](https://github.com/users/samharrelson/projects/1/views/4) · [Contact](https://ecologicalintentionality.org/contact)
 
 **Sam Harrelson**  
 Ecology, Spirituality, and Religion  

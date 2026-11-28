@@ -18,6 +18,19 @@ PAIRS = [
 
 
 class ExportTests(unittest.TestCase):
+    def test_method_resources_are_individually_allowlisted(self):
+        with TemporaryDirectory() as tmp:
+            vault = Path(tmp)
+            public = vault / "Public/Tracking"
+            public.mkdir(parents=True)
+            for title in ("Argumentative Genealogy in Practice", "Argument Revision Template", "Unapproved Method Draft"):
+                (public / (title + ".md")).write_text("Public draft", encoding="utf-8")
+            pairs = list(exporter.iter_source_pairs(vault))
+            self.assertEqual({p[2].as_posix() for p in pairs}, {
+                "method/argumentative-genealogy-in-practice.md",
+                "method/argument-revision-template.md",
+            })
+
     def setUp(self):
         self.full, self.titles = exporter.build_public_index(PAIRS)
         self.target = Path("project/where-the-inquiry-stands.md")

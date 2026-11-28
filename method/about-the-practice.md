@@ -1,5 +1,5 @@
 ---
-description: About Field Notes and the Black Walnut Field Notes series.
+description: "How I connect field encounters, scholarly interpretation and a public record of revision, with the method's limits kept visible."
 ---
 **Field Notes** is the public research notebook for this project. Its first and currently central series, **Black Walnut Field Notes**, emerges from a practice of repeatedly sitting with a black walnut tree in Spartanburg, South Carolina and attending to what happens there.
 
@@ -30,6 +30,10 @@ Over time, the notes gather around recurring questions: attention and possession
 ## The methods essay
 
 *November 27, 2026*
+
+The working essay is now published. The November 16 and 19 sections below preserve the earlier proposals that led to it; their references to a forthcoming paper describe that earlier stage. Publication makes the argument available for criticism. Its usefulness to an independent reader remains to be evaluated.
+
+For a shorter entry point, follow [the November 12–13 worked example](argumentative-genealogy-in-practice.md) or adapt [the Argument Revision Template](argument-revision-template.md).
 
 In [Who Has a Say in the Record](../essays/who-has-a-say-in-the-record.md), I develop the earlier discussions below into a connected argument about preserving failed inferences and the grounds of their revision. I follow four histories, compare what this practice inherits, and ask what another reader can recover, challenge and carry into a different inquiry. The essay offers a test of that usefulness; an independent reader's actual use remains to be documented.
 
@@ -77,7 +81,7 @@ A daily series and a roadmap can encourage a finding every morning. They can als
 
 Publishing a plan can also affect the conditions under which I carry it out. Announcing a plan might make it harder to abandon; a genre that rewards surprises might create the opposite pressure. The order of publication and action cannot establish either effect. I need to distinguish what occurred from a causal story about what publicity made me do. The same applies to other people's participation: anticipating an audience could affect what someone feels free to say, but that possibility is not evidence that it happened in a particular conversation.
 
-Preparation is part of this question too. I use AI tools to help prepare scripts, check sources, clean transcripts and draft the public notes. I review the resulting accounts and remain responsible for their claims and their publication. A prepared distinction read aloud at the tree does not become an independent discovery by entering the recording. The notes therefore distinguish what preparation supplied from what the encounter added, contradicted or left unsettled.
+Preparation is part of this question too. I use AI tools to help prepare scripts based on previous reading, check sources, and clean transcripts from my daily audio notes. I review the resulting accounts and remain responsible for their claims and their publication in my own words. A prepared distinction read aloud at the tree does not become an independent discovery by entering the recording. The notes therefore distinguish what preparation supplied from what the encounter added, contradicted, or left unsettled.
 
 The useful response is to keep the evidential demand attached to the claim. An unchanged decision, an unresolved identification or a morning without a new finding can belong in the record. A criterion should be checked for the bounded work it names, with the public evidence linked. It should not stand in for proving the whole theory or for finishing an ongoing obligation of care.
 

@@ -1,7 +1,11 @@
 ---
 description: I develop and test ecological intentionality and the Ecology of the Cross through field encounters, texts and documented cases.
 ---
+# Essays and Working Arguments
+
 *Working arguments in ecological intentionality.*
+
+Start with [the methods essay](who-has-a-say-in-the-record.md) for argumentative genealogy, [a worked revision](../method/argumentative-genealogy-in-practice.md) for a shorter example, or [the reusable template](../method/argument-revision-template.md) for your own research. [About the Practice](../method/about-the-practice.md) explains how these arguments grow from field encounters and reading.
 
 The Black Walnut Field Notes record particular encounters: what I perceived, remembered, inferred, questioned, and could not determine. The [concept pages](../concepts/Ecological%20Intentionality.md) follow the philosophical vocabulary and thinkers shaping the inquiry. This section has another purpose. It gathers **extended arguments** that draw those encounters and texts together into propositions a reader can question, correct, or reject.
 

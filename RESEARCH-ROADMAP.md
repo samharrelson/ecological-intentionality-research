@@ -6,6 +6,42 @@ This roadmap accompanies the [visual research board](https://github.com/users/sa
 
 **The affirmative starting point is the ecological directedness of intentional life.** Dated Black Walnut Field Notes document changes in what I notice, anticipate, value and intend, including reported transfer into ordinary situations beyond the tree. That history matters, but the larger constructive question concerns **present individual and shared conscious directedness**: whether relationships with independently active lives and material places can participate in specifying what an intention is *for*, its possible futures and its fulfillment, while those realities remain irreducibly other. This positive problem deserves an account *before* asking whether an established philosophical framework is inadequate. The strongest explanations from Husserl, Stein, Merleau-Ponty, Bateson, Ruyer, Indigenous relational thought and other sources remain serious tests, not obstacles to be dismissed. The work must still distinguish recorded change, its multiple possible causes, normatively adequate care, and a distinctive constitutive claim. In parallel, *The Ecology of the Cross* asks a separate constructive theological question about incarnation, crucifixion, resurrection, and creaturely participation.
 
+## Current orientation: November 28, 2026
+
+I have published working philosophical comparisons, a bounded institutional case assessment and a methods essay. These are completed deliverables whose arguments remain open to criticism. The dated findings include corrected attributions, narrowed necessity claims and distinctions among formation, specification and fulfillment; none establishes the entire ecological proposal.
+
+The strongest surviving questions concern what living relationships contribute beyond established explanations, the evidence needed for organism-specific care, and the separate warrants of the theological account. Independent evaluation of argumentative genealogy remains open. The November 30 constructive statement and its claim-to-source review are the next synthesis, not an already released result.
+
+The formal count remains **53 checked / 5 unchecked across 14 open issues**, with **25/25** designated November 30 criteria. I retain the earlier dated counts below as records of their stages. [Follow a worked correction](method/argumentative-genealogy-in-practice.md) or [use the revision template](method/argument-revision-template.md) to explore the method.
+
+## How to read the status of a research question
+
+The public board groups questions by these research stages. The status indicates the stage of investigation, not how likely a theory is to be correct. Issue states are not philosophical verdicts.
+
+- **Open question:** a problem is clearly stated, but work has not yet produced a provisional answer.
+- **Investigating:** sources, field examples, and serious objections are being compared.
+- **Evidence review:** an emerging response is being tested against its strongest rivals and possible defeaters.
+- **Public finding:** a dated, qualified public analysis is ready to link and scrutinize.
+- **Revised or rejected:** a formulation was narrowed, defeated, or superseded; the history of the change remains visible.
+
+An issue can remain open even when public notes or partial findings are published. Closing an issue may mark a question as answered, revised, superseded, or no longer useful; closure is not proof of a theory.
+
+## Evidence and source policy
+
+Each issue should say what is being claimed, what an existing theory might already explain, and what observation or textual argument could challenge the candidate claim.
+
+Field encounters are not retroactive illustrations. In reporting them I distinguish what was perceptually given, what was inferred, what was remembered or anticipated, what was interpreted through a concept, and what remained inaccessible. Biological, phenomenological, metaphysical, ethical, and theological claims have different warrants.
+
+A source may be a **reading target**, a **selected-passage check**, or a **completed and page-verified reading**. Those statuses should not be blurred, and bibliographic or interpretive revisions are part of the public research record.
+
+## Public and private boundaries
+
+This is **not** a copy of my private doctoral research notebook or my task list. Public issues link to curated public notes and sources, not raw field recordings, family details, private correspondence, Zotero storage, or unpublished Comps material. I use the GitHub Project to organize these issues. Editorial review governs what crosses the private/public boundary; the board records the work's stage.
+
+Readers are welcome to offer substantive references, counterarguments, and corrections through the linked public issues. Disagreement and failed hypotheses are meaningful findings when the evidence supports them.
+
+The purpose of the roadmap is to make the inquiry more answerable to others, not to make it appear more settled.
+
 ## Eight open workstreams
 
 | Workstream | Public research question |
@@ -316,31 +352,3 @@ The public issue is a navigable record of the question; its checkboxes indicate 
 The underlying field journal, intimate encounters, consent-sensitive knowledge, exploratory drafts, and unpublished research remain private. A record of revision can be transparent without being exhaustive. Publication is a governed scholarly choice, not an automatic Git synchronization rule.
 
 The November 19 bounded comparison in [What this practice inherits](method/about-the-practice.md#what-this-practice-inherits) now develops into the complete November 27 essay, [*Who Has a Say in the Record*](essays/who-has-a-say-in-the-record.md). Its verified publication completes [issue #7's draft-paper criterion](https://github.com/samharrelson/ecological-intentionality-research/issues/7). The proposed outside-reader test remains an evaluation of scholarly usefulness, with no completed reader uptake claimed.
-
-## How to read the status of a research question
-
-The public board groups questions by these research stages. The status indicates the stage of investigation, not how likely a theory is to be correct. Issue states are not philosophical verdicts.
-
-- **Open question:** a problem is clearly stated, but work has not yet produced a provisional answer.
-- **Investigating:** sources, field examples, and serious objections are being compared.
-- **Evidence review:** an emerging response is being tested against its strongest rivals and possible defeaters.
-- **Public finding:** a dated, qualified public analysis is ready to link and scrutinize.
-- **Revised or rejected:** a formulation was narrowed, defeated, or superseded; the history of the change remains visible.
-
-An issue can remain open even when public notes or partial findings are published. Closing an issue may mark a question as answered, revised, superseded, or no longer useful; closure is not proof of a theory.
-
-## Evidence and source policy
-
-Each issue should say what is being claimed, what an existing theory might already explain, and what observation or textual argument could challenge the candidate claim.
-
-Field encounters are not retroactive illustrations. In reporting them I distinguish what was perceptually given, what was inferred, what was remembered or anticipated, what was interpreted through a concept, and what remained inaccessible. Biological, phenomenological, metaphysical, ethical, and theological claims have different warrants.
-
-A source may be a **reading target**, a **selected-passage check**, or a **completed and page-verified reading**. Those statuses should not be blurred, and bibliographic or interpretive revisions are part of the public research record.
-
-## Public and private boundaries
-
-This is **not** a copy of my private doctoral research notebook or my task list. Public issues link to curated public notes and sources, not raw field recordings, family details, private correspondence, Zotero storage, or unpublished Comps material. I use the GitHub Project to organize these issues. Editorial review governs what crosses the private/public boundary; the board records the work's stage.
-
-Readers are welcome to offer substantive references, counterarguments, and corrections through the linked public issues. Disagreement and failed hypotheses are meaningful findings when the evidence supports them.
-
-The purpose of the roadmap is to make the inquiry more answerable to others, not to make it appear more settled.
