@@ -13,6 +13,7 @@ from html import escape
 import posixpath
 from urllib.parse import quote, unquote, urlsplit
 from datetime import date, datetime, time, timezone
+from zoneinfo import ZoneInfo
 from email.utils import format_datetime
 from pathlib import Path
 import re
@@ -73,7 +74,7 @@ def public_link(url: str) -> str | None:
     return None
 
 
-def inline_html(text: str) -> str:
+def inline_html(text: str, footnote_ref=None) -> str:
     """Render basic Markdown without trusting raw HTML or local links."""
     links = []
 
@@ -89,17 +90,67 @@ def inline_html(text: str) -> str:
         return f"FEEDLINKPLACEHOLDER{len(links) - 1}END"
 
     text = re.sub(r"!?\[([^\]]+)\]\(([^)\s]+)\)", render_link, text)
+    notes = []
+    note_marker = "FEEDNOTEPLACEHOLDER"
+    while note_marker in text or any(note_marker in value for value in links):
+        note_marker += "X"
+    if footnote_ref is not None:
+        def render_note(match):
+            notes.append(footnote_ref(match.group(1)))
+            return f"{note_marker}{len(notes) - 1}END"
+        # Links have already been escaped and protected: never insert generated
+        # citation markup inside a source-supplied URL or HTML attribute.
+        text = re.sub(r"\[\^([^\]\n]+)\]", render_note, text)
     escaped = escape(text)
     escaped = re.sub(r"\*\*([^*\n]+)\*\*", r"<strong>\1</strong>", escaped)
     escaped = re.sub(r"(?<!\*)\*([^*\n]+)\*(?!\*)", r"<em>\1</em>", escaped)
+    for i, value in enumerate(notes):
+        escaped = escaped.replace(f"{note_marker}{i}END", value)
     for i, value in enumerate(links):
         escaped = escaped.replace(f"FEEDLINKPLACEHOLDER{i}END", value)
     return escaped
 
 
-def markdown_to_html(text: str) -> str:
+def markdown_to_html(text: str, note_prefix: str = "note") -> str:
     """Render already-public Markdown as reader-friendly, sanitized HTML."""
-    lines = body_without_frontmatter(text).splitlines()
+    source_lines = body_without_frontmatter(text).splitlines()
+    lines = []
+    definitions = {}
+    i = 0
+    while i < len(source_lines):
+        found = re.match(r"^\[\^([^\]\n]+)\]:[ \t]*(.*)$", source_lines[i])
+        if not found:
+            lines.append(source_lines[i]); i += 1
+            continue
+        key, first = found.groups()
+        if key in definitions:
+            raise ValueError(f"Duplicate footnote definition: {key}")
+        parts = [first]
+        i += 1
+        while i < len(source_lines):
+            line = source_lines[i]
+            if line.startswith(("    ", "\t")):
+                parts.append(line.strip()); i += 1
+            elif not line.strip() and i + 1 < len(source_lines) and source_lines[i + 1].startswith(("    ", "\t")):
+                parts.append(""); i += 1
+            else:
+                break
+        definitions[key] = "\n".join(parts)
+        lines.append("")
+    numbers = {}
+    occurrences = {}
+    # Only generated numeric IDs and a restricted prefix enter attributes.
+    prefix = re.sub(r"[^a-zA-Z0-9_-]", "-", note_prefix)
+
+    def reference(key):
+        number = numbers.setdefault(key, len(numbers) + 1)
+        count = occurrences.get(key, 0) + 1
+        occurrences[key] = count
+        return (f'<sup id="{prefix}-ref-{number}-{count}"><a href="#{prefix}-{number}" '
+                f'aria-label="Note {number}">{number}</a></sup>')
+
+    def render_inline(value):
+        return inline_html(value, reference)
     fragments = []
     paragraph = []
     bullets = []
@@ -107,17 +158,17 @@ def markdown_to_html(text: str) -> str:
 
     def flush_para():
         if paragraph:
-            fragments.append("<p>" + inline_html(" ".join(paragraph)) + "</p>")
+            fragments.append("<p>" + render_inline(" ".join(paragraph)) + "</p>")
             paragraph.clear()
 
     def flush_bullets():
         if bullets:
-            fragments.append("<ul>" + "".join("<li>" + inline_html(x) + "</li>" for x in bullets) + "</ul>")
+            fragments.append("<ul>" + "".join("<li>" + render_inline(x) + "</li>" for x in bullets) + "</ul>")
             bullets.clear()
 
     def flush_quote():
         if quoted:
-            fragments.append("<blockquote><p>" + inline_html(" ".join(quoted)) + "</p></blockquote>")
+            fragments.append("<blockquote><p>" + render_inline(" ".join(quoted)) + "</p></blockquote>")
             quoted.clear()
 
     for raw in lines:
@@ -133,7 +184,7 @@ def markdown_to_html(text: str) -> str:
         if heading:
             flush_para(); flush_bullets(); flush_quote()
             level = min(len(heading.group(1)) + 1, 6)
-            fragments.append(f"<h{level}>" + inline_html(heading.group(2)) + f"</h{level}>")
+            fragments.append(f"<h{level}>" + render_inline(heading.group(2)) + f"</h{level}>")
         elif quote_line:
             flush_para(); flush_bullets()
             quoted.append(quote_line.group(1))
@@ -145,6 +196,21 @@ def markdown_to_html(text: str) -> str:
             paragraph.append(line)
 
     flush_para(); flush_bullets(); flush_quote()
+    # Retain unreferenced bibliography rather than silently discarding it.
+    for key in definitions:
+        numbers.setdefault(key, len(numbers) + 1)
+    if numbers:
+        items = []
+        for key, number in numbers.items():
+            definition = definitions.get(key, f"Missing footnote definition: {key}.")
+            paragraphs = ["<p>" + inline_html(" ".join(part.splitlines())) + "</p>"
+                          for part in definition.split("\n\n")]
+            backlinks = " ".join(
+                f'<a href="#{prefix}-ref-{number}-{n}" aria-label="Back to reference {number}.{n}">↩{n}</a>'
+                for n in range(1, occurrences.get(key, 0) + 1)
+            )
+            items.append(f'<li id="{prefix}-{number}">' + "".join(paragraphs) + backlinks + "</li>")
+        fragments.append('<section class="footnotes" aria-label="Notes"><h3>Notes</h3><ol>' + "".join(items) + '</ol></section>')
     return "\n".join(fragments)
 
 
@@ -205,15 +271,22 @@ def public_metadata(notes_dir: Path) -> dict[str, dict[str, str]]:
         metadata = frontmatter(path.read_text(encoding="utf-8"))
         if metadata.get("date") != day or not metadata.get("description"):
             continue
-        # Duplicate exported filenames for one date are common while renaming.
-        # Their date-specific public permalink is the stable article identity.
-        result.setdefault(day, {"date": day, "description": metadata["description"], "body": path.read_text(encoding="utf-8")})
+        if day in result:
+            raise ValueError(f"Duplicate exported sit date: {day}; choose the canonical filename")
+        result[day] = {"date": day, "description": metadata["description"], "body": path.read_text(encoding="utf-8")}
     return result
 
 
-def build_xml(index_text: str, notes_dir: Path) -> bytes:
+def build_xml(index_text: str, notes_dir: Path, existing_xml: bytes | None = None) -> bytes:
     curated = curated_sits(index_text)
     metadata = public_metadata(notes_dir)
+    existing = {}
+    if existing_xml is not None:
+        for old in ET.fromstring(existing_xml).findall("./channel/item"):
+            guid = old.findtext("guid")
+            if not guid or guid in existing or not old.findtext("pubDate"):
+                raise ValueError("Existing feed has a missing/duplicate GUID or missing publication date")
+            existing[guid] = old
     missing = sorted(day for day, _ in curated if day not in metadata)
     if missing:
         raise ValueError("Public index lists dates without matching exported sit metadata: " + ", ".join(missing))
@@ -234,11 +307,27 @@ def build_xml(index_text: str, notes_dir: Path) -> bytes:
         ET.SubElement(item, "link").text = permalink
         ET.SubElement(item, "guid", isPermaLink="true").text = permalink
         ET.SubElement(item, "description").text = metadata[day]["description"]
-        ET.SubElement(item, f"{{{CONTENT}}}encoded").text = markdown_to_html(metadata[day]["body"])
-        # Source records a field-sit day, not an exact website publication time.
-        # A constant UTC day boundary keeps the item stable during edits.
-        stamp = datetime.combine(date.fromisoformat(day), time.min, tzinfo=timezone.utc)
-        ET.SubElement(item, "pubDate").text = format_datetime(stamp, usegmt=True)
+        rendered = markdown_to_html(metadata[day]["body"], note_prefix="note-" + day)
+        old = existing.get(permalink)
+        if old is not None:
+            old_html = old.findtext(f"{{{CONTENT}}}encoded") or ""
+            # October 16's old feed used a stale filename's homepage photo
+            # placeholders. Selecting the canonical file must not cause an
+            # unrelated historical content edit during citation migration.
+            upgraded_photo_links = old_html.replace(
+                f'<a href="{SITE}/">illustrated field-notes site</a>',
+                f'<a href="{permalink}">illustrated field-notes site</a>',
+            )
+            if rendered == upgraded_photo_links:
+                rendered = old_html
+        ET.SubElement(item, f"{{{CONTENT}}}encoded").text = rendered
+        # Preserve every existing date verbatim. Future entries use noon in
+        # America/New_York, a nominal local sit day, not a claimed posting hour.
+        stamp = datetime.combine(date.fromisoformat(day), time(12), tzinfo=ZoneInfo("America/New_York"))
+        ET.SubElement(item, "pubDate").text = (
+            old.findtext("pubDate") if old is not None
+            else format_datetime(stamp.astimezone(timezone.utc), usegmt=True)
+        )
     ET.indent(root, space="  ")
     return b'<?xml version="1.0" encoding="UTF-8"?>\n' + ET.tostring(root, encoding="utf-8") + b"\n"
 
@@ -251,9 +340,9 @@ def main() -> int:
     args = parser.parse_args()
     vault = Path(args.vault).expanduser().resolve()
     repo = Path(args.repo).expanduser().resolve()
-    xml = build_xml(read_public_index(vault), repo / "field-notes")
     dest = repo / "docs/sits.xml"
     old = dest.read_bytes() if dest.is_file() else None
+    xml = build_xml(read_public_index(vault), repo / "field-notes", existing_xml=old)
     if old is not None:
         # Navigation edits must not silently discard the published feed history.
         # Any deliberate removal needs a separate review.
