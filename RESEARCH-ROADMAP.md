@@ -19,6 +19,16 @@ This roadmap accompanies the [visual research board](https://github.com/users/sa
 | Field method and warranted inference | [#6: How should the Black Walnut Field Notes test and correct philosophical claims?](https://github.com/samharrelson/ecological-intentionality-research/issues/6) |
 | Versioned scholarship and intellectual genealogy | [#7: Can versioned public scholarship preserve philosophical failure as reusable evidence?](https://github.com/samharrelson/ecological-intentionality-research/issues/7) |
 
+## November 28: responsiveness and the conditions of care
+
+In [The Tree We Brought Inside](https://ecologicalintentionality.org/Public/Tracking/Sits/2026-11-28+-+The+Tree+We+Brought+Inside), the cut fir complicates my comparison of living organisms and artifacts. Its changing material condition can still require a response. Responsiveness therefore cannot by itself distinguish what continuing organismic development contributes to an undertaking. I connect acquired capacities, the present specification of a purpose and independently constrained fulfillment while retaining Husserl's strong cultural-object account in *Ideas II* §50.
+
+My longstanding unease about purchasing cut trees has become a more definite intention to investigate sourcing. Stein helps me distinguish living form from fabrication; Kimmerer presses reciprocity and accountability within her Indigenous context. Gregersen's deep incarnation, Moltmann's Sabbath and Bonaventure's vestiges give my theological proposal separate grounds. I ask what celebration can form its participants to learn and undertake without treating another life's loss as its chosen gift.
+
+**Criterion disposition:** this published comparison advances [#12](https://github.com/samharrelson/ecological-intentionality-research/issues/12), but farm-level provenance, an assessment of practices and alternatives, and an evidence-based ethical judgment remain open. No additional criterion is completed. The fresh count remains **53 checked / 5 unchecked across 14 open issues**, including **25/25** designated November 30 milestone criteria. I retain all issue states, metadata and Project stages.
+
+**Publication:** the verified [November 28 export](https://github.com/samharrelson/ecological-intentionality-research/commit/5177ce77e00c6811ce989e24c14dd2ee6a3cc3c1) records the sit and supporting pages. The deployed feed has 81 entries with all previous 80 item blocks preserved. Earlier dated assessments below retain their historical status; the November 30 statement and finite source review remain the next writing and review work.
+
 ## November 27: a complete methods essay and a correction's later use
 
 I have published [*Who Has a Say in the Record: Argumentative Genealogy and Reusable Revision in Ecological Inquiry*](essays/who-has-a-say-in-the-record.md). The essay connects an earlier claim, its grounds, a challenge, the decision to retain or revise it, the remaining uncertainty and an accessible record. Its four histories distinguish a retrospective baseline repair, hypothetical counterexamples to a necessity claim, a newly considered causal hypothesis and a correction's reported later use. Each gives another reader a definite inference to examine.

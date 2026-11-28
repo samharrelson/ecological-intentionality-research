@@ -20,6 +20,14 @@ I now have six sustained working comparisons. [*What Flesh Explains*](essays/wha
 
 A theological companion, [*The Ecology of the Cross* (#5)](https://github.com/samharrelson/ecological-intentionality-research/issues/5), asks about creaturely participation and communion without possession. Its scriptural, Christological, and historical arguments require their own warrant.
 
+## November 28: a cut tree and a more definite inquiry
+
+In [The Tree We Brought Inside](https://ecologicalintentionality.org/Public/Tracking/Sits/2026-11-28+-+The+Tree+We+Brought+Inside), I compare the rooted walnut with a cut Fraser fir. A cut tree remains materially responsive, so responsiveness alone cannot distinguish the contribution of continuing organismic development. I keep biological history, cultural significance, the purpose of care and its conditions of fulfillment distinct. My longstanding unease about buying cut trees has acquired a newly specified sourcing inquiry; I have yet to establish this tree's farm history or judge the available alternatives.
+
+Husserl's account of cultural objects in *Ideas II* §50 remains a strong explanation of the fir's significance and its role in further conduct. Stein's account of living form, Kimmerer's situated ethic of reciprocity, Gregersen's deep incarnation, Moltmann's shared Sabbath rest and Bonaventure's creatures as vestiges contribute distinct philosophical and theological resources. I develop their connections without treating the encounter as proof of their claims or assigning sacrifice to other lives.
+
+The sit and supporting pages are published and preserved in the [November 28 export](https://github.com/samharrelson/ecological-intentionality-research/commit/5177ce77e00c6811ce989e24c14dd2ee6a3cc3c1). The [RSS feed](https://samharrelson.github.io/ecological-intentionality-research/sits.xml) now contains **81 entries**, retaining its previous 80 items. This comparison advances [#12's contested-care inquiry](https://github.com/samharrelson/ecological-intentionality-research/issues/12), whose evidence-based ethical judgment remains unfinished. The formal count stays **53 checked / 5 unchecked across 14 open issues**, with **25/25** designated November 30 criteria. The statement and its claim-to-source review remain ahead.
+
 ## November 27: a correction becomes available for further inquiry
 
 In [What the Oak Brings Into View](field-notes/2026-11-27%20-%20What%20the%20Oak%20Brings%20Into%20View.md), I identify new fallen pieces as oak and credit an earlier correction with helping me recognize them. I distinguish the comparisons supporting the present identification from my retrospective account of learning. The sequence connects changed access, acquired discrimination and the specification of a further inquiry, while leaving the stronger causal and constitutive claims open.
