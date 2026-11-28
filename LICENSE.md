@@ -11,6 +11,8 @@ You may share and adapt this material for any purpose, provided appropriate attr
 License:
 https://creativecommons.org/licenses/by/4.0/
 
+The complete [CC BY 4.0 legal code](LICENSES/CC-BY-4.0.txt) is included in this repository, copied from [Creative Commons' official text](https://creativecommons.org/licenses/by/4.0/legalcode.txt).
+
 Suggested attribution:
 
 > Sam Harrelson, *Ecological Intentionality: Public Research Layer*, ecologicalintentionality.org and github.com/samharrelson/ecological-intentionality-research.
@@ -20,6 +22,8 @@ Suggested attribution:
 Original scripts and automation code in this repository are licensed under the MIT License.
 
 Copyright © 2026 Sam Harrelson.
+
+The complete [MIT License](LICENSES/MIT.txt) applies to this original code. Its standard text is available in the [SPDX license-text catalog](https://github.com/spdx/license-list-data/blob/main/text/MIT.txt). The separate licenses retain the division between scholarly content and code described here.
 
 ## Third-party material
 

@@ -13,7 +13,8 @@ Only explicitly mapped public pages and the curated `Public/Tracking/Sits` and `
 3. On the Mac, run this from the repository directory:
 
 ```bash
-./scripts/publish.sh "/Users/samharrelson/Vaults/Obsidian"
+VAULT_PATH="$HOME/path/to/your/Obsidian-vault"
+./scripts/publish.sh "$VAULT_PATH"
 ```
 
 The script pulls remote changes with a fast-forward-only guard, exports the approved Markdown, generates the sits-only RSS file, runs the privacy guard, stages the public export and `docs` folder, commits, and pushes. If Terminal refuses the push with a 403 but GitHub Desktop is authenticated, push the one waiting commit from Desktop; do **not** repeat the export unnecessarily.
@@ -21,11 +22,15 @@ The script pulls remote changes with a fast-forward-only guard, exports the appr
 For a dry run from the repository root:
 
 ```bash
-python3 scripts/sync_public_research.py --vault "/Users/samharrelson/Vaults/Obsidian"
-python3 scripts/build_sits_feed.py --vault "/Users/samharrelson/Vaults/Obsidian"
+VAULT_PATH="$HOME/path/to/your/Obsidian-vault"
+python3 scripts/sync_public_research.py --vault "$VAULT_PATH"
+python3 scripts/build_public_indexes.py
+python3 scripts/build_sits_feed.py --vault "$VAULT_PATH"
 ```
 
 ## RSS: Black Walnut Field Notes only
+
+The generated `field-notes/README.md` and `concepts/README.md` provide repository navigation. The guarded publication script regenerates them from exported public files; CI checks that they are current. They contain no private source inventory. Resolve duplicate sit dates before generation; see [the October 16 filename history](project/archive-filenames.md).
 
 The feed is generated at `docs/sits.xml`. It contains the dated sit links intentionally listed under **All sits** in the public `Public/Tracking/Field Notes.md` archive, cross-checked against exported public `field-notes/` metadata. Month subheadings can organize that complete archive. Home's **Recent sits** section is a fallback only when the archive file is absent. An existing empty or invalid archive fails without falling back to Home, and the builder refuses to remove an existing feed item. Creating a file in the Sits folder alone doesn't add it to RSS; editing Sources, thinker pages, site layout or other research notes does not create a feed item.
 
