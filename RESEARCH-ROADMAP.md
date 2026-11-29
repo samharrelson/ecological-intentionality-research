@@ -6,7 +6,7 @@ This roadmap accompanies the [visual research board](https://github.com/users/sa
 
 **The affirmative starting point is the ecological directedness of intentional life.** Dated Black Walnut Field Notes document changes in what I notice, anticipate, value and intend, including reported transfer into ordinary situations beyond the tree. That history matters, but the larger constructive question concerns **present individual and shared conscious directedness**: whether relationships with independently active lives and material places can participate in specifying what an intention is *for*, its possible futures and its fulfillment, while those realities remain irreducibly other. This positive problem deserves an account *before* asking whether an established philosophical framework is inadequate. The strongest explanations from Husserl, Stein, Merleau-Ponty, Bateson, Ruyer, Indigenous relational thought and other sources remain serious tests, not obstacles to be dismissed. The work must still distinguish recorded change, its multiple possible causes, normatively adequate care, and a distinctive constitutive claim. In parallel, *The Ecology of the Cross* asks a separate constructive theological question about incarnation, crucifixion, resurrection, and creaturely participation.
 
-## Current orientation: November 28, 2026
+## Current orientation: November 29, 2026
 
 I have published working philosophical comparisons, a bounded institutional case assessment and a methods essay. These are completed deliverables whose arguments remain open to criticism. The dated findings include corrected attributions, narrowed necessity claims and distinctions among formation, specification and fulfillment; none establishes the entire ecological proposal.
 
@@ -54,6 +54,16 @@ The purpose of the roadmap is to make the inquiry more answerable to others, not
 | Ecology of the Cross | [#5: What affirmative theological claim does the Ecology of the Cross make?](https://github.com/samharrelson/ecological-intentionality-research/issues/5) |
 | Field method and warranted inference | [#6: How should the Black Walnut Field Notes test and correct philosophical claims?](https://github.com/samharrelson/ecological-intentionality-research/issues/6) |
 | Versioned scholarship and intellectual genealogy | [#7: Can versioned public scholarship preserve philosophical failure as reusable evidence?](https://github.com/samharrelson/ecological-intentionality-research/issues/7) |
+
+## November 29: a purpose takes shape through a place
+
+In [The Life Around a Purpose](field-notes/2026-11-29%20-%20The%20Life%20Around%20a%20Purpose.md), I describe a retained undertaking becoming more definite through the ground, acorns, twigs and arrangements it encounters. That supports practical specification. A living being can supply a condition of action, be an intended beneficiary and actually benefit; those roles can overlap, but evidence of one does not establish the others. Husserl's practical and communicative account remains a strong explanation, and nonliving obstacles could also shape the arrangement.
+
+I also explain what I hope the [worked correction](method/argumentative-genealogy-in-practice.md), [revision template](method/argument-revision-template.md) and versioned record can make possible for another researcher. Their availability is established; independent reconstruction and reuse remain to be tested. The theological proposal retains its distinct grounds in received agency and shared creaturely joy.
+
+**Criterion disposition:** this continuation advances #14's constructive question and #12's distinction between specification and care. It completes no further criterion. The count remains **53 checked / 5 unchecked across 14 open issues**, including **25/25** designated November 30 criteria. The November 30 statement and finite #6 review remain ahead.
+
+**Publication:** the verified [November 29 export](https://github.com/samharrelson/ecological-intentionality-research/commit/473dfefd49056b2e050c5d792e6e6474db3709c3) preserves the sit and supporting pages. The deployed feed contains 82 entries, with all 81 previous item blocks, GUIDs and publication dates unchanged.
 
 ## November 28: responsiveness and the conditions of care
 
