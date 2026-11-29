@@ -37,7 +37,11 @@ EXACT_FILES = {
     Path("Public/Tracking/How the Inquiry Developed.md"): Path("project/how-the-inquiry-developed.md"),
     Path("Public/Tracking/Sources & Reading.md"): Path("project/sources-and-reading.md"),
     Path("Public/Tracking/About the Practice.md"): Path("method/about-the-practice.md"),
+    # Current Essays locations and former root locations are alternatives.
+    # The duplicate-destination guard rejects both copies existing together.
+    Path("Public/Tracking/Essays/Argumentative Genealogy in Practice.md"): Path("method/argumentative-genealogy-in-practice.md"),
     Path("Public/Tracking/Argumentative Genealogy in Practice.md"): Path("method/argumentative-genealogy-in-practice.md"),
+    Path("Public/Tracking/Essays/Argument Revision Template.md"): Path("method/argument-revision-template.md"),
     Path("Public/Tracking/Argument Revision Template.md"): Path("method/argument-revision-template.md"),
     Path("Public/Tracking/Sit Template.md"): Path("method/sit-template.md"),
     # Only individually approved public essay sources are eligible for export.

@@ -24,8 +24,8 @@ This file documents the only Obsidian sources that the automated exporter is all
 | `Public/Tracking/How the Inquiry Developed.md` | `project/how-the-inquiry-developed.md` |
 | `Public/Tracking/Sources & Reading.md` | `project/sources-and-reading.md` |
 | `Public/Tracking/About the Practice.md` | `method/about-the-practice.md` |
-| `Public/Tracking/Argumentative Genealogy in Practice.md` | `method/argumentative-genealogy-in-practice.md` |
-| `Public/Tracking/Argument Revision Template.md` | `method/argument-revision-template.md` |
+| `Public/Tracking/Essays/Argumentative Genealogy in Practice.md` (current) or `Public/Tracking/Argumentative Genealogy in Practice.md` (legacy) | `method/argumentative-genealogy-in-practice.md` |
+| `Public/Tracking/Essays/Argument Revision Template.md` (current) or `Public/Tracking/Argument Revision Template.md` (legacy) | `method/argument-revision-template.md` |
 | `Public/Tracking/Sit Template.md` | `method/sit-template.md` |
 
 The Essays entries are an **individual-file allowlist**, not a wildcard on `Public/Tracking/Essays`. Each new essay requires explicit approval for public release and its own entry in this map and the exporter. An entry prepares export eligibility; it does not establish that website publication has happened. Publish the reviewed public source and verify its served website version before running the export.
@@ -48,7 +48,7 @@ The inquiry overview and research history are separate, explicit source entries.
 
 ## Website preview metadata
 
-The two methodology resources were individually approved on November 28, 2026. Their stable website routes are `/method/argumentative-genealogy-in-practice` and `/method/argument-revision-template`. These exact mappings do not authorize a methodology-folder wildcard or any private working draft. Verify each served page before export.
+The two methodology resources were individually approved on November 28, 2026. Their current source files are grouped under `Public/Tracking/Essays/` for website navigation; their stable website routes remain `/method/argumentative-genealogy-in-practice` and `/method/argument-revision-template`, and their repository destinations remain under `method/`. Each current location and its legacy root location are alternatives: only one source for each destination may exist. The exporter rejects duplicate copies. These exact mappings do not authorize an Essays or methodology-folder wildcard or any private working draft. Verify each served page before export.
 
 Website preview properties, including `cover` and `image`, are removed from exported frontmatter. Their values may name attachments outside the public source tree. The selected website image remains on the published site; GitHub receives the public note's descriptive metadata and a link to its illustrated page. The privacy guard continues to reject private attachment paths.
 
