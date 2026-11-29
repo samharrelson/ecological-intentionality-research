@@ -5,6 +5,10 @@ tags:
 ---
 I turn to Niels Henrik Gregersen for the questions of evolutionary suffering, the cross and *deep incarnation*. His work raises a theological question that my black walnut encounters cannot answer on their own: how might Christian theology speak about God's relation to vulnerable biological life without interpreting creaturely suffering as deserved punishment or making suffering itself a necessary good?
 
+## November 29: received agency and entrusted work
+
+In [The Life Around a Purpose](../field-notes/2026-11-29%20-%20The%20Life%20Around%20a%20Purpose.md), Mark 13:33–37 opens an Advent question about the capacities formed through entrusted work. Gregersen's “The Cross of Christ in an Evolutionary World” (2001), §I, gives my response a Christological ground: receiving grace enables creative acts of love and justice. I propose that participation in Christ can form communities able to receive another's situation and reconsider their own arrangements. Luther is mediated through Gregersen, and the communal ecological extension is my argument to make. A task's completion and the actual good of those it affects still need to be distinguished.
+
 ## November 28: the lives that sustain a celebration
 
 In [The Tree We Brought Inside](../field-notes/2026-11-28%20-%20The%20Tree%20We%20Brought%20Inside.md), I return to Gregersen's 2015 introduction, C2, which includes trees, growth and decay within the biological conditions shared through the incarnation. His opening distinction, attributed to Richard Bauckham, preserves the difference between Christ's presence in, with and for creatures and incarnation as everything. I propose that participation in Christ can form celebrants willing to investigate and respond to the costs of their joy. The fir's cutting doesn't become sacred or equivalent to Christ's death through that comparison.

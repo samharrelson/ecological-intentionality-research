@@ -9,6 +9,10 @@ I use the walnut encounters to test bodily spatiality, motricity, the operative 
 
 The October 13 reading of [Bryan Smyth](Bryan%20Smyth.md) adds a further control: early embodied phenomenology may radicalize the transcendental project rather than abandon it. The Preface to *Phenomenology of Perception*, pp. lxxiv–lxxvi in the Landes translation, distinguishes perception from scientific explanation while explicitly acknowledging Husserl's problem of others. Smyth's practical interpretation of a common world raises a question about the conditions of empirical correction; it does not settle the relation between the early work and the unfinished late ontology.
 
+## November 29: learning more and remaining situated
+
+In [The Life Around a Purpose](../field-notes/2026-11-29%20-%20The%20Life%20Around%20a%20Purpose.md), moving between the walnut and the fence lets me return to a familiar bark marking from another position. Further evidence could explain that marking. It would not remove the situatedness of the seeing through which I investigate it. I draw on *The Visible and the Invisible* (Lingis, 1968), 139–140 and 147–148, to distinguish an answerable empirical question from noncoincidence within sensible belonging. This gives late flesh a positive place in the account while retaining what Husserl and early embodied phenomenology already explain. The change of position supplies no access to the walnut's possible experience.
+
 ## November 23: learning and continuity
 
 In [Learning, Flesh, and Continuing Lives](../essays/learning-flesh-and-continuing-lives.md), I reconstruct [Kirkpatrick's](Andrew%20Trevor%20Kirkpatrick.md) strongest continuity case. The early text already connects acquired bodily abilities with perceptual learning (*Phenomenology of Perception*, Landes 2012, 144–145, 153–155). Its tacit cogito also depends on expression (426), which gives the continuity reading a stronger reply to the later self-criticism (*The Visible and the Invisible*, Lingis 1968, 171, 179).

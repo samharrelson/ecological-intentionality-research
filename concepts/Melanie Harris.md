@@ -18,6 +18,9 @@ Browse: #melanieharris
 
 ## From the sits
 
+- [November 29, 2026: The Life Around a Purpose](../field-notes/2026-11-29%20-%20The%20Life%20Around%20a%20Purpose.md): *Ecowomanism* (Orbis Books, 2017), 41–43, keeps African American environmental histories, ecomemory, agency and the distribution of burdens within the inquiry. Harris develops Kimberly N. Ruffin's beauty-to-burden formulation in that context. I bring her challenge to the conditions that make a familiar use of my yard possible: access, land, labor and whose knowledge counts. The application requires actual records and other people's accounts. My familiarity with the place does not supply that history or make our experiences equivalent.
+
+
 - [November 25, 2026: Room to Continue](../field-notes/2026-11-25%20-%20Room%20to%20Continue.md): *Ecowomanism*, ch. 2, 41–46, helps me question whose account could revise a favorable interpretation of conservation at Mariandale. I distinguish a community limiting its own authority from one placing costs on people who cannot refuse them. I develop those questions in [A Commitment with a Future](../essays/a-commitment-with-a-future.md). Accounts from people seeking homes or maintaining the place could change my judgment of whose good the arrangement serves.
 
 - [November 24, 2026: Following This Life](../field-notes/2026-11-24%20-%20Following%20This%20Life.md): I bring *Ecowomanism*, ch. 2, 37–38 and 41–46, to the question of who can define, revise or decline a communal project. Her Black ecowomanist account of history, agency and power requires more than inviting people to supply labor. The church-ground proposal still needs ecological and institutional evidence.

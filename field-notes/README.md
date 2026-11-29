@@ -4,10 +4,11 @@ A sit is a recurring recorded field encounter. These curated public notes preser
 
 [Read the illustrated website archive](https://ecologicalintentionality.org/field-notes) · [Subscription guide](https://samharrelson.github.io/ecological-intentionality-research/) · [Direct RSS XML](https://samharrelson.github.io/ecological-intentionality-research/sits.xml)
 
-## 81 dated entries
+## 82 dated entries
 
 This index is generated from the public files in this directory. [Filename history](../project/archive-filenames.md) explains the canonical October 16 copy.
 
+- [2026-11-29: The Life Around a Purpose](2026-11-29%20-%20The%20Life%20Around%20a%20Purpose.md)
 - [2026-11-28: The Tree We Brought Inside](2026-11-28%20-%20The%20Tree%20We%20Brought%20Inside.md)
 - [2026-11-27: What the Oak Brings Into View](2026-11-27%20-%20What%20the%20Oak%20Brings%20Into%20View.md)
 - [2026-11-26: What Returning Carries](2026-11-26%20-%20What%20Returning%20Carries.md)

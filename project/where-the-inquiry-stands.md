@@ -1,7 +1,7 @@
 ---
 description: I set out the current argument, its strongest comparisons and the questions I am carrying forward.
 ---
-*Updated November 28, 2026 · Black Walnut Field Notes · An argument in progress*
+*Updated November 29, 2026 · Black Walnut Field Notes · An argument in progress*
 
 ## The inquiry at a glance
 
@@ -13,7 +13,9 @@ For the method, start with [a worked correction](../method/argumentative-genealo
 
 ## Latest development
 
-In [The Tree We Brought Inside](../field-notes/2026-11-28%20-%20The%20Tree%20We%20Brought%20Inside.md), I bring the walnut into comparison with a Fraser fir we bought for Christmas. Cutting has interrupted the fir's development as a rooted whole, but its changing condition can still require a response. This helps me distinguish a being's biological history, continuing development, cultural significance and the conditions of a particular undertaking. The comparison asks what the independently developing organism contributes beyond the responsiveness that Husserl's account of cultural objects and practical motivation can already describe. I've also begun a more definite inquiry into the origins of the fir and the responsibilities of a celebration; its outcome remains open.
+In [The Life Around a Purpose](../field-notes/2026-11-29%20-%20The%20Life%20Around%20a%20Purpose.md), I remember putting up a tent: clearing acorns and twigs, choosing ground and arranging bedding. A familiar purpose became particular through conditions I hadn't decided in advance. That gives the constructive account a useful distinction. A place can help specify an undertaking while the question of benefit to the lives there remains open. Husserl's practical and communicative accounts already explain substantial parts of the setup, and material properties could account for the immediate decisions. I need to show what the independently developing lives contribute beyond that explanation.
+
+[Yesterday's comparison with a cut fir](../field-notes/2026-11-28%20-%20The%20Tree%20We%20Brought%20Inside.md) had already made responsiveness a more demanding test: a cut tree can still change condition and require a response. Today I carry that lesson into a retained purpose. The next question is what evidence would show that an undertaking also benefits the lives that help give it shape.
 
 I've been returning regularly to a black walnut in Spartanburg, South Carolina, keeping dated recordings, observations, photographs and research notes. The practice began with a phenomenological question about how another living being appears. It has opened a further question about **how the world participates in the directedness of individual and communal consciousness**. I want to explain how independent lives and material processes shape what I notice, imagine, judge and undertake, and how their continuing conditions bear on the fulfillment or correction of a purpose.
 
@@ -109,6 +111,8 @@ The public record also needs to show its own limits. My November 27 methods essa
 
 
 ## A separate theological question
+
+On the first Sunday of Advent, [The Life Around a Purpose](../field-notes/2026-11-29%20-%20The%20Life%20Around%20a%20Purpose.md) brings Mark 13:33–37 into the question of capacities formed through entrusted work. Gregersen's reading of received grace and Moltmann's account of shared rest give the proposal its theological grounds. I argue that participation in Christ can form communities able to receive another's situation and reconsider their arrangements, while shared joy and creaturely worth exceed the completion of a task. The sit's source notes distinguish those texts from my ecological extension. The seasonal future of the walnut is a different kind of expectation from Advent's hope in Christ.
 
 The [November 27 reflection](../field-notes/2026-11-27%20-%20What%20the%20Oak%20Brings%20Into%20View.md) develops participation as a capacity to receive responsibilities beyond a community's initial purpose. Gregersen's interpretation of Luther gives me an account of received grace enabling love and justice; Moltmann's Sabbath discussion gives shared creaturely existence worth beyond its usefulness to a project. My ecological extension asks how affected lives can change communal deliberation and who carries the cost of its decisions. These theological warrants concern the formation of a participant and a community. The branches themselves establish no redemptive meaning.
 
