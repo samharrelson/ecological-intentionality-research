@@ -35,6 +35,17 @@ Browse by tag: #brentano · #husserl · #edithstein · #MerleauPonty · #melanie
 
 Thinker links are used selectively in sit notes only when a thinker is actually shaping, challenging, or revising the interpretation. The broader bibliography remains here even when a source has not yet earned an active role in a field note.
 
+## November 30: voice, living development and a more demanding comparison
+
+[What I Can Say From Here](../field-notes/2026-11-30%20-%20What%20I%20Can%20Say%20From%20Here.md) gives the present argument two definite questions: what hearing my own speaking contributes to this encounter, and what following the walnut's own development requires beyond the attachment and living relationships an artifact can also sustain.
+
+- Merleau-Ponty, *The Visible and the Invisible*, ed. Lefort, trans. Lingis (1968), 147–148, considers reversibility without completed coincidence, including the voice as uttered and heard. I extend that discussion to a possible later encounter with a recording. The equipment, delay and any actual revision require their own description.
+- Husserl, *Ideas II*, trans. Rojcewicz and Schuwer (1989), §§50–51, gives practical significance and human communication substantial explanatory roles. *Analyses Concerning Passive and Active Synthesis*, trans. Steinbock (2001), §2, 44–45, describes perceptual specification becoming habitually available. These resources remain strong explanations of learning and conduct in my comparison.
+- Bateson, *Steps to an Ecology of Mind* (Jason Aronson, 1987), 305–308, 450–454 and 465–466, helps me follow learned contexts and the circuits relevant to an activity. The tree, a made object and a remembered relationship can enter that explanation without becoming one phenomenal subject.
+- Gregersen, “The Cross of Christ in an Evolutionary World” (2001), §I, connects received grace with agency in love and justice, through his reading of Luther. Moltmann, *God in Creation*, trans. Kohl (Fortress, 1993), XI, 285–287, joins shared creaturely joy, Sabbath and liberation. My proposal about communities whose purposes can be revised through regard for other lives is a further theological argument. Moltmann's Jewish creation and Exodus contexts remain part of that comparison.
+
+The [public research method](https://ecologicalintentionality.org/method/argumentative-genealogy-in-practice) provides a way to retain the relation between a prepared question, its occasion and later reconsideration. A future playback can confirm, correct or leave the account unchanged; its result needs to be described when it happens.
+
 ## November 29: specification, fulfillment and the lives around a purpose
 
 [The Life Around a Purpose](../field-notes/2026-11-29%20-%20The%20Life%20Around%20a%20Purpose.md) gives a retained purpose a concrete setting: choosing ground, clearing acorns and arranging bedding for a tent. The sources help me distinguish what the place contributes from what the undertaking does for the lives there.

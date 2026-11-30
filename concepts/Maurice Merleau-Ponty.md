@@ -9,6 +9,10 @@ I use the walnut encounters to test bodily spatiality, motricity, the operative 
 
 The October 13 reading of [Bryan Smyth](Bryan%20Smyth.md) adds a further control: early embodied phenomenology may radicalize the transcendental project rather than abandon it. The Preface to *Phenomenology of Perception*, pp. lxxiv–lxxvi in the Landes translation, distinguishes perception from scientific explanation while explicitly acknowledging Husserl's problem of others. Smyth's practical interpretation of a common world raises a question about the conditions of empirical correction; it does not settle the relation between the early work and the unfinished late ontology.
 
+## November 30: speaking, hearing and a possible return
+
+In [What I Can Say From Here](../field-notes/2026-11-30%20-%20What%20I%20Can%20Say%20From%20Here.md), I attend to my own speaking while looking at wet bark. *The Visible and the Invisible* (Lefort/Lingis, 1968), 147–148, gives me a comparison in which the voice as uttered and heard belongs to reversibility without completed coincidence. I read this as difference within bodily belonging. Recording and later listening extend the question through equipment, delay and another occasion of attention. Whether that return changes a judgment needs to be described after it happens. The prepared script's role also belongs to the history of the encounter, alongside what I actually hear and see.
+
 ## November 29: learning more and remaining situated
 
 In [The Life Around a Purpose](../field-notes/2026-11-29%20-%20The%20Life%20Around%20a%20Purpose.md), moving between the walnut and the fence lets me return to a familiar bark marking from another position. Further evidence could explain that marking. It would not remove the situatedness of the seeing through which I investigate it. I draw on *The Visible and the Invisible* (Lingis, 1968), 139–140 and 147–148, to distinguish an answerable empirical question from noncoincidence within sensible belonging. This gives late flesh a positive place in the account while retaining what Husserl and early embodied phenomenology already explain. The change of position supplies no access to the walnut's possible experience.
@@ -32,6 +36,8 @@ Browse: #MerleauPonty
 **November 7: a shared sensible scene does not settle whose good matters.** The same sunlight, walnut bark, yellow litter, ivy, violet and lilyturf belong to one field of my perception in [the November 7 encounter](../field-notes/2026-11-07%20-%20Whose%20Good%20Governs%20the%20Act.md). Merleau-Ponty's flesh and *écart* invite me to think about embodied belonging, visibility and difference without assuming that looking from outside gives me the being's interior. Yet I cannot infer from shared sensible appearance that these organisms are members of one whole, have compatible needs, or are co-conscious. The further burden is to explain what late flesh adds beyond already embodied Husserlian motivation, then whether it explains the practical purposes I formed in relation to the living walnut. Flesh is not itself a botanical report or a rule for managing invasive plants.
 
 ## From the sits
+
+- [November 30, 2026: What I Can Say From Here](../field-notes/2026-11-30%20-%20What%20I%20Can%20Say%20From%20Here.md): Hearing my own speaking gives the voice discussion in *The Visible and the Invisible* (Lingis, 1968), 147–148, a concrete occasion. Later playback is my mediated application and remains a further encounter to describe.
 
 - [November 23, 2026: What We Learn to See](../field-notes/2026-11-23%20-%20What%20We%20Learn%20to%20See.md): I distinguish optical access, learned recognition and an inquiry shaped through another person's question. Early embodiment and Kirkpatrick's continuity account already explain substantial parts of that history; late flesh gives worldly belonging an ontological articulation.
 
