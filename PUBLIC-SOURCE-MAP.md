@@ -20,6 +20,7 @@ This file documents the only Obsidian sources that the automated exporter is all
 | `Public/Tracking/Essays/What Fuller Understanding Requires.md` | `essays/what-fuller-understanding-requires.md` |
 | `Public/Tracking/Essays/A Commitment with a Future.md` | `essays/a-commitment-with-a-future.md` |
 | `Public/Tracking/Essays/Who Has a Say in the Record.md` | `essays/who-has-a-say-in-the-record.md` |
+| `Public/Tracking/Essays/November 30 Research Statement.md` | `essays/november-30-research-statement.md` |
 | `Public/Tracking/Where the Inquiry Stands.md` | `project/where-the-inquiry-stands.md` |
 | `Public/Tracking/How the Inquiry Developed.md` | `project/how-the-inquiry-developed.md` |
 | `Public/Tracking/Sources & Reading.md` | `project/sources-and-reading.md` |
@@ -39,6 +40,8 @@ The individual mapping for *Learning, Flesh, and Continuing Lives* was prepared 
 The individual mapping for *What Fuller Understanding Requires* was prepared on November 24, 2026, for the reviewed Stein and Husserl comparison. It establishes export eligibility for that one public source. Verify the served website version before its first export; the private comparison and source record remain outside this mapping.
 
 The individual mapping for *A Commitment with a Future* was prepared on November 25, 2026, for the reviewed Mariandale case assessment. It establishes eligibility for that public essay source. Publish and verify its served website version before the first export; the private assessment, source dossier and transcript remain outside this mapping.
+
+The individual mapping for *November 30 Research Statement* was prepared on November 30, 2026, for the authorized public milestone statement. It establishes eligibility for this public essay source, distinct from the November 30 sit with the title *What I Can Say From Here*. Publish and verify the served statement before its first export. The private milestone drafts, source review, working notes and publication handoff remain outside this mapping.
 
 The current essay index is `Overview.md`, with the stable website permalink `/essays`; the older `Essays.md` source name remains supported. Only one may exist at a time. The long and short approved names for *Whose Good?* are also alternatives, not separate files to export together; duplicate sources are rejected. Its stable website permalink is `/essays/whose-good` regardless of the local filename.
 

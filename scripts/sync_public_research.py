@@ -62,6 +62,7 @@ EXACT_FILES = {
     Path("Public/Tracking/Essays/What Fuller Understanding Requires.md"): Path("essays/what-fuller-understanding-requires.md"),
     Path("Public/Tracking/Essays/A Commitment with a Future.md"): Path("essays/a-commitment-with-a-future.md"),
     Path("Public/Tracking/Essays/Who Has a Say in the Record.md"): Path("essays/who-has-a-say-in-the-record.md"),
+    Path("Public/Tracking/Essays/November 30 Research Statement.md"): Path("essays/november-30-research-statement.md"),
 }
 
 FOLDER_MAP = {

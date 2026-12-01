@@ -15,6 +15,12 @@ The chronology is part of the evidence of how the inquiry developed, not a list 
 
 For the current, shorter account, return to [Where the Inquiry Stands](where-the-inquiry-stands.md).
 
+## November 30, later: the constructive statement
+
+In [What I Can Say From Here: November 30 Research Statement](../essays/november-30-research-statement.md), I bring the semester's philosophical, theological and methodological work into one account. Formation, specification and fulfillment organize the argument through the branch correction, climbing dome and imagined replica. Late Merleau-Ponty changes my earlier division between belonging and otherness; Stein keeps individuality, development and received being active within the comparison.
+
+I develop the Ecology of the Cross through participation, received agency, shared purposes and creaturely worth. The method preserves the grounds of revision and the different kinds of evidence the claims require. Co-constitution without co-intention remains a stronger proposal to develop, and the final paper will distinguish it from formation, motivation and independent conditions of success. The statement gives the proposed committee three questions about the contribution, the constitutive claim and the place of theology and method in the dissertation.
+
 ## November 30: what this organism contributes
 
 In [What I Can Say From Here](../field-notes/2026-11-30%20-%20What%20I%20Can%20Say%20From%20Here.md), I bring the milestone's prepared questions into a sunny, chilly encounter with bare branches and wet bark. I attend to my speaking and hearing while considering the later return a recording could make possible. Merleau-Ponty's voice discussion in *The Visible and the Invisible*, 147–148, gives this relation a philosophical comparison. The script helped direct the attention; listening to today's recording remains a further occasion whose actual contribution needs its own account.

@@ -13,6 +13,14 @@ I publish these as working essays whose claims remain open to criticism and revi
 
 ## Working essays
 
+### [What I Can Say From Here: November 30 Research Statement](november-30-research-statement.md)
+
+*Comprehensive Exam 2 Milestone Statement*
+
+**November 30, 2026 · Working research statement · Version 1**
+
+I bring formation, specification and fulfillment into a connected account of ecological intentionality. The statement follows the branch correction, climbing dome and imagined replica through my current philosophical argument, develops the Ecology of the Cross as a theological direction, and sets out the methodological work and questions I am carrying into the final paper.
+
 ### [Who Has a Say in the Record](who-has-a-say-in-the-record.md)
 
 *Argumentative Genealogy and Reusable Revision in Ecological Inquiry*
