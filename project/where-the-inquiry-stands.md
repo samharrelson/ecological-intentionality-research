@@ -1,7 +1,7 @@
 ---
 description: I set out the current argument, its strongest comparisons and the questions I am carrying forward.
 ---
-*Updated November 30, 2026 · Black Walnut Field Notes · An argument in progress*
+*Updated December 1, 2026 · Black Walnut Field Notes · An argument in progress*
 
 ## The inquiry at a glance
 
@@ -12,6 +12,14 @@ The philosophical task is to explain what this connected account adds to strong 
 For the method, start with [a worked correction](../method/argumentative-genealogy-in-practice.md) and [the reusable template](../method/argument-revision-template.md). The detailed argument and dated developments below remain part of the record.
 
 ## Latest development
+
+In [What I Can Learn to Expect](../field-notes/2026-12-01%20-%20What%20I%20Can%20Learn%20to%20Expect.md), I choose a familiar knot in the walnut's bark, expect to feel roughness and report finding it when I touch the tree. I name tomorrow as the first return. Remembered contact, the prepared question and present touch each contribute something to this small inquiry. The morning portrait and late-afternoon recording document different moments.
+
+This gives the comparison a starting point. Finding the knot again and feeling rough bark can answer a question about recognition and tactile expectation. To follow living development, I also need a feature and an interval suited to that question, with some account of what an observation would lead me to reconsider. The knot may remain a useful landmark while another feature or a longer interval carries that part of the inquiry. I choose the climbing dome as the artifact comparison; selecting a particular dome feature and recording its starting condition are still ahead.
+
+The distinction helps me connect formation, present specification and fulfillment without asking one observation to answer every question. Today's confirmation has a place in the argument, and the next visit can build on it. Listening back also remains a separate next step whose contribution I still need to describe.
+
+### November 30: what this organism contributes
 
 In [What I Can Say From Here](../field-notes/2026-11-30%20-%20What%20I%20Can%20Say%20From%20Here.md), the comparison with an artifact becomes more demanding. A made tree can carry affection, memory and a relationship with its maker. It can therefore mediate living relationships of its own. My question concerns what the walnut's own continuing development contributes to inquiry: what I should expect, which evidence I need and what would count as fulfilling a purpose directed toward this life. My belief that the walnut is alive already changes the comparison, so the next test must distinguish that belief from evidence of the organism's activity.
 
