@@ -1,34 +1,16 @@
 # Changelog
 
-## Unreleased — Qualified September–October public findings
+## 0.3.0 — 2026-11-30 — November 30 research snapshot
 
-- Add six dated public findings (#8–#13) with checkable evidence and explicit remaining questions, preserving the original seven open workstreams.
-- Amend the public roadmap and repository overview to distinguish completed narrow results from unproved philosophical and theological claims.
-- Link the bounded results back to relevant ongoing questions #1, #3, #6, and #7, without closing their core explanatory burdens.
-
-
-## Unreleased — Essays as versioned public arguments
-
-- Add an Essays index and two working essays to the explicit public source map, without exporting future drafts automatically.
-- Preserve the October 24 co-constitution proposition separately from the November 3 beneficiary-sensitive account of practical purpose.
-- Support a shorter local *Whose Good?* filename without changing the stable public URL or GitHub archive path.
-- Extend guarded publication staging, privacy scans, and regression tests to the approved Essays archive.
-- Keep private Comps 2 drafts outside the public source boundary.
-
-## Unreleased — Sits-only RSS subscription
-
-- Generate stable RSS 2.0 from the curated public Home sit index and exported field-note metadata, not site-wide changes.
-- Include safely rendered, already-public sit bodies as full-text RSS content, preserving short preview descriptions.
-- Stage `docs/sits.xml` in the guarded publication workflow, with no media or private files included.
-- Add feed regression tests and a standalone GitHub Pages endpoint (enabled separately in repository settings).
-
-## Unreleased — Inquiry overview and research history
-
-- Separate the living `Where the Inquiry Stands` overview from the durable `How the Inquiry Developed` research-history archive.
-- Add an explicit archive source mapping without broadening the private-vault boundary.
-- Convert heading-level Obsidian navigation into GitHub links.
-- Preserve the spoken introduction as an external website recording with a readable, collapsible public transcript; do not copy audio into the repository.
-- Add regression tests to the public research validation workflow.
+- Add the November 30 research statement as an individually approved public essay, connecting ecological formation, creaturely difference, constructive theology and argument revision. Private milestone drafts and source reviews remain excluded.
+- Preserve 83 dated field notes and 11 working essays and statements. Retain the October co-constitution proposition, the later account of practical purpose, six qualified findings and their continuing explanatory questions.
+- Add the methods essay, a worked argumentative genealogy and a reusable revision template, with limits on claims of independent reuse.
+- Separate the current-inquiry overview from the durable research-history archive. Preserve heading navigation and the website's spoken introduction through its external link and readable public transcript, without copying audio into the repository.
+- Maintain individual-file essay mappings, public-link conversion, duplicate-source checks, filename alternatives and privacy validation. New drafts do not enter the export automatically.
+- Add generated field-note and concept indexes, canonical October 16 filename documentation, portable workflow examples and complete CC BY 4.0 and MIT license texts with their distinct scope retained.
+- Add a sits-only full-text RSS feed and GitHub Pages subscription endpoint, now driven by the full Field Notes index. Preserve the documented November 28 citation-rendering migration, all existing item identities and dates, and all 83 entries at this checkpoint.
+- Extend regression tests and guarded publication staging across the approved public archive, with private material excluded.
+- Prepare citation metadata for the new Zenodo version using reserved DOI 10.5281/zenodo.24704503 under concept DOI 10.5281/zenodo.23176757. Preserve the October 0.2.1 archive and its version DOI.
 
 ## 0.2.1 — First citable research snapshot
 
