@@ -25,6 +25,8 @@ In [*What This Life Makes Possible*](https://ecologicalintentionality.org/sits/2
 
 ## From the sits
 
+- [December 3, 2026: What I Bring Back](../field-notes/2026-12-03%20-%20What%20I%20Bring%20Back.md): I remember watching birds move through the leaves and report finding familiar roughness at the knot. The touch confirms an expectation; the birds give my question about care a particular encounter to follow. My pleasure at seeing them also belongs in the account of how I judge the decision.
+
 - [November 27, 2026: What the Oak Brings Into View](../field-notes/2026-11-27%20-%20What%20the%20Oak%20Brings%20Into%20View.md): I report considering walnut and oak before identifying newly fallen branches. The earlier correction has made a distinction between location and origin available to my inquiry. I can describe the comparisons I now make and the learning I recall while keeping their evidential roles distinct. The walnut's earlier leaf loss also changed what could be seen; acquired attention and altered access contributed together.
 
 - [November 26, 2026: What Returning Carries](../field-notes/2026-11-26%20-%20What%20Returning%20Carries.md): I recognize compound-leaf axes through earlier learning and compare a recovered journal entry with yesterday's reflection. The older song reference establishes recurrence; reopening it now helps specify a present inquiry. I separate that documented sequence from the still-open question of how the earlier encounter shaped yesterday's attention.

@@ -1,7 +1,7 @@
 ---
 description: I set out the current argument, its strongest comparisons and the questions I am carrying forward.
 ---
-*Updated December 1, 2026 · Black Walnut Field Notes · An argument in progress*
+*Updated December 3, 2026 · Black Walnut Field Notes · An argument in progress*
 
 ## The inquiry at a glance
 
@@ -12,6 +12,16 @@ The philosophical task is to explain what this connected account adds to strong 
 For the method, start with [a worked correction](../method/argumentative-genealogy-in-practice.md) and [the reusable template](../method/argument-revision-template.md). The detailed argument and dated developments below remain part of the record.
 
 ## Latest development
+
+In [What I Bring Back](../field-notes/2026-12-03%20-%20What%20I%20Bring%20Back.md), I recall watching Carolina wrens and a northern cardinal moving through the retained leaves. I had already considered birds among the lives the decision might support. This encounter gives that concern a particular activity to follow. I feel glad to have left the leaves, while what the birds found and how the decision affected them remain questions for further inquiry.
+
+That distinction gives the paper a useful case. Earlier encounters and reading helped form a concern; retaining the leaves gave it a practical course; the birds' activity helps specify the next question. Whether the purpose has helped those lives depends on what happens to them as well as what I learn or feel. Stein's distinction between knowing a possible good and realizing it helps me keep those accomplishments connected and distinct.[^inquiry19stein]
+
+In the review after the sit, I give the leaf decision a bounded ethical account: keep whole leaves in the naturalized patch, maintain usable routes, and reconsider their placement if access becomes unsafe or reliable evidence shows harm to particular plants. The [full reflection](../field-notes/2026-12-03%20-%20What%20I%20Bring%20Back.md) connects that judgment with ecological guidance and the competing needs of this place. This written assessment identifies what care presently requires while leaving its actual effects open to inquiry.
+
+I also return to Tuesday's knot and report finding the expected roughness. Renewed confirmation is an answer worth recording. It leaves the walnut's development as a further inquiry with its own feature and timescale to choose. I bring these cases into the final paper to explain how capacities form, purposes become definite and different questions find their answers.
+
+### December 1: a familiar feature and a more definite question
 
 In [What I Can Learn to Expect](../field-notes/2026-12-01%20-%20What%20I%20Can%20Learn%20to%20Expect.md), I choose a familiar knot in the walnut's bark, expect to feel roughness and report finding it when I touch the tree. I name tomorrow as the first return. Remembered contact, the prepared question and present touch each contribute something to this small inquiry. The morning portrait and late-afternoon recording document different moments.
 
@@ -99,7 +109,7 @@ My present work is to **write the constructive argument while continuing to test
 
 [^inquiry23theology]: Leonardo Boff, *Cry of the Earth, Cry of the Poor*, trans. Phillip Berryman (Orbis Books, 1997), ch. 9, “The Cosmic Christ,” especially “The Passion of the World and the Cosmic Christ” and “Resurrection: Revolutionizing Evolution”; Niels Henrik Gregersen, “Introduction,” in *Incarnation: On the Scope and Depth of Christology* (Fortress Press, 2015), 1–21, C3.1–C3.3 and concluding recipient-mode discussion. The account of communal formation is my constructive proposal.
 
-[^inquiry20gregersen]: Niels Henrik Gregersen, [“The Cross of Christ in an Evolutionary World,”](https://doi.org/10.1111/0012-2033.00075) *Dialog* 40, no. 3 (2001): 192–207, §I, “How Illusory are Human Capacities?”, and §§III–V; [“Introduction,”](https://www.jstor.org/stable/j.ctt13wwwk5.4) in *Incarnation: On the Scope and Depth of Christology*, ed. Gregersen (Minneapolis: Fortress Press, 2015), 1–21, C2, C3.1–C3.3 and the concluding recipient-mode discussion. I attribute the account of grace and agency to Gregersen's reading of Luther; those Luther passages have not been independently checked. My communal ecological application is a constructive extension.
+[^inquiry20gregersen]: Niels Henrik Gregersen, [“The Cross of Christ in an Evolutionary World,”](https://doi.org/10.1111/0012-2033.00075) *Dialog* 40, no. 3 (2001): 192–207, §I, “How Illusory are Human Capacities?”, and §§III–V; [“Introduction,”](https://www.jstor.org/stable/j.ctt13wwwk5.4) in *Incarnation: On the Scope and Depth of Christology*, ed. Gregersen (Minneapolis: Fortress Press, 2015), 1–21, C2, C3.1–C3.3 and the concluding recipient-mode discussion. The account of grace and agency is Gregersen's reading of Luther. My communal ecological application is a constructive extension.
 
 [^inquiry19stein]: Edith Stein, *Finite and Eternal Being*, trans. Kurt F. Reinhardt, CWES 9 (ICS Publications, 2002), V §§16–17, 312–316; *On the Problem of Empathy*, trans. Waltraut Stein, 3rd rev. ed. (ICS Publications, 1989), II §2(c), 10–11. Stein's conceptual account is distinct from the ecological evidence needed for a particular intervention.
 
