@@ -1,7 +1,7 @@
 ---
 description: A developing research history of the Black Walnut Field Notes and ecological intentionality inquiry, beginning September 2026.
 ---
-*Research-development archive · Begun September 2026 · Last updated December 1, 2026*
+*Research-development archive · Begun September 2026 · Last updated December 4, 2026*
 
 This research history began with a preserved version of the earlier **Where the Inquiry Stands** page. It traces the field encounters, readings, objections, and changes of interpretation that shaped the inquiry through September and October 2026, and it can continue as the work develops. I have kept the earlier account intact, including proposals that remain provisional or have since been complicated. The [shorter overview](where-the-inquiry-stands.md) offers an accessible entry into the current argument.
 
@@ -9,13 +9,23 @@ The chronology is part of the evidence of how the inquiry developed, not a list 
 
 **Browse by theme:** [Starting question](#where-the-inquiry-stands) · [Perception and livingness](#from-perception-to-livingness) · [Place and agency](#place-and-agency-change-the-starting-question) · [Gift and care](#gift-obligation-and-asymmetry) · [Embodiment and evidence](#october-embodiment-history-and-evidence) · [Theological horizon](#a-theological-question-opened-by-remainder) · [Open questions](#current-live-questions) · [Interlocutors](#current-interlocutors)
 
-**December developments:** [3](#december-3-a-care-purpose-meets-the-birds-in-the-leaves) · [1](#december-1-a-familiar-feature-and-a-more-definite-question)
+**December developments:** [4](#december-4-the-spring-i-had-counted-on) · [3](#december-3-a-care-purpose-meets-the-birds-in-the-leaves) · [1](#december-1-a-familiar-feature-and-a-more-definite-question)
 
 **November developments:** [30 (statement)](#november-30-later-the-constructive-statement) · [30](#november-30-what-this-organism-contributes) · [29](#november-29-the-life-around-a-purpose) · [28](#november-28-the-tree-we-brought-inside) · [27](#november-27-what-a-correction-makes-available-later) · [26](#november-26-what-an-earlier-record-makes-possible-now) · [25](#november-25-a-continuing-inquiry-and-a-changed-immediate-intention) · [24](#november-24-fuller-understanding-and-different-fulfillments) · [23](#november-23-learning-and-the-strongest-continuity-account) · [22](#november-22-recognition-inquiry-and-a-living-beneficiary) · [21](#november-21-receiving-direction-and-the-known-image) · [20](#november-20-the-lives-that-form-us) · [19 (essay)](#november-19-later-a-life-of-its-own) · [19 (sit)](#november-19-continuing-a-purpose-without-fulfilling-every-good) · [18](#november-18-preparing-an-inquiry-together) · [17](#november-17-a-reason-matters-without-prevailing) · [16](#november-16-an-act-of-mine-and-a-purpose-we-may-carry) · [15](#november-15-a-stable-purpose-acquires-a-present-target) · [14](#november-14-care-familiarity-and-welcome) · [13](#november-13-what-a-purpose-leaves-out) · [12](#november-12-the-return-as-a-third-moment) · [11](#november-11-on-the-far-side-of-an-action) · [10](#november-10-a-definite-intention-an-open-future) · [9](#november-9-a-named-intention-and-a-tested-ability) · [8](#november-8-formation-becomes-a-more-accountable-history) · [7](#november-7-i-state-the-living-organism-claim-more-strongly) · [6](#november-6-a-stable-concern-an-operative-purpose) · [5](#november-5-explaining-changes-and-asking-what-care-requires) · [4](#november-4-investigation-becomes-the-next-purpose) · [3](#november-3-what-care-is-for) · [2](#november-2-constructive-refinement-through-a-stronger-prior-explanation) · [1](#november-1-from-imagining-care-to-choosing-and-revising-an-action)
 
 **October developments:** [13](#october-13-separate-questions-must-still-answer-to-one-another) · [16](#october-16-what-a-new-perspective-does-not-give) · [17](#october-17-when-the-conditions-of-appearance-change) · [18](#october-18-the-return-can-confirm-without-correcting) · [19](#october-19-what-a-clearer-view-leaves-open) · [20](#october-20-what-touch-leaves-open) · [21 (preserved account)](#preserved-october-21-research-account) · [24–31](#the-october-24-turn-from-description-to-a-proposition) · [30](#october-30-a-changed-action-outside-the-backyard)
 
 For the current, shorter account, return to [Where the Inquiry Stands](where-the-inquiry-stands.md).
+
+## December 4: the spring I had counted on
+
+In [The Spring I Had Counted On](../field-notes/2026-12-04%20-%20The%20Spring%20I%20Had%20Counted%20On.md), preparing to leave this place makes a familiar future explicit. I had expected to see the walnut here in spring. The day's prepared questions help me attend to that expectation, while the afternoon reflection gives it a personal weight that I can hear in the sadness of leaving. I remember the roughness of the knot and imagine a later return to look toward the crown from the road. Remembered contact and a proposed return have different places in this history.
+
+Husserl's *Ideas II*, §59, 268 and n. 1, gives a substantial account of background anticipation becoming explicit and of habit taking shape through circumstances and similar memories. That account helps me describe how returning had carried an expected season. My ecological proposal follows how repeated encounters help form an expectation, changed circumstances give a continuing purpose another form, and the particular life being followed bears on what could answer it.
+
+The image question becomes more useful when I keep the dates and purposes specific. An older photograph can disclose something I missed in an earlier view. A new photograph, a reliable report or a visit may provide evidence about a later condition. Remembering the walnut, learning how its crown changes and contributing to its well-being are connected undertakings with different conditions of fulfillment. A change in access asks me to consider which means can serve the inquiry I actually have.
+
+Stein helps me distinguish the accomplishment of knowing a possible good from its realization in the life concerned. Merleau-Ponty keeps the account grounded in bodily belonging and noncoincidence. Moltmann's Sabbath brings creaturely worth and shared rest into my theological question about gratitude and responsibility. The sit's four source notes provide the passages. These conversations give the paper a constructive way to hold together what the relation has formed in me and the walnut's future beyond the portion I can witness. Carrying the practice into another place remains a purpose whose development I will have to follow.
 
 ## December 3: a care purpose meets the birds in the leaves
 

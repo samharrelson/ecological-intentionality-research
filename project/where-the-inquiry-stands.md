@@ -1,7 +1,7 @@
 ---
 description: I set out the current argument, its strongest comparisons and the questions I am carrying forward.
 ---
-*Updated December 3, 2026 · Black Walnut Field Notes · An argument in progress*
+*Updated December 4, 2026 · Black Walnut Field Notes · An argument in progress*
 
 ## The inquiry at a glance
 
@@ -12,6 +12,18 @@ The philosophical task is to explain what this connected account adds to strong 
 For the method, start with [a worked correction](../method/argumentative-genealogy-in-practice.md) and [the reusable template](../method/argument-revision-template.md). The detailed argument and dated developments below remain part of the record.
 
 ## Latest development
+
+### December 4: the spring I had counted on
+
+In [The Spring I Had Counted On](../field-notes/2026-12-04%20-%20The%20Spring%20I%20Had%20Counted%20On.md), preparing to leave makes an expected future explicit. I had counted on seeing the walnut here in spring. Familiarity had carried that expectation before I made it a plan, and the prepared questions help me describe what its interruption means.
+
+Husserl's account of background anticipation and habit already gives this event a strong explanation, including the role of circumstances and remembered experience.[^inquiry4husserl] My question follows the history across its changes: what helped form this expectation, how leaving changes the ways I intend to remain attentive, and what evidence could answer a question about this particular life.
+
+That gives the paper another concrete distinction. Remembering the walnut, finding out how its crown develops and contributing to its well-being are related purposes with different conditions of fulfillment. An old photograph, a newly made image, a reliable report and a visit each offer particular ways to learn. I want to carry habits of attention into another place while remaining open to what I will have to learn there.
+
+The sadness belongs in this account. It shows how much the anticipated season mattered to me; the walnut's continuing life gives me questions beyond my own experience of leaving. My theological proposal concerns how gratitude can become responsibility for lives whose futures extend beyond my purposes. The [sit's source notes](../field-notes/2026-12-04%20-%20The%20Spring%20I%20Had%20Counted%20On.md) connect that proposal with Moltmann's Sabbath and keep its theological work visible.
+
+### December 3: a care purpose meets the birds in the leaves
 
 In [What I Bring Back](../field-notes/2026-12-03%20-%20What%20I%20Bring%20Back.md), I recall watching Carolina wrens and a northern cardinal moving through the retained leaves. I had already considered birds among the lives the decision might support. This encounter gives that concern a particular activity to follow. I feel glad to have left the leaves, while what the birds found and how the decision affected them remain questions for further inquiry.
 
@@ -106,6 +118,8 @@ The strongest philosophical burden is to show whether a relationship with anothe
 In [Who Has a Say in the Record](../essays/who-has-a-say-in-the-record.md), I compare the correction histories with environmental phenomenology, reflexive autoethnography and open notebook science. I propose an independent reader's test: recover an earlier claim, identify the grounds for its revision, state what survives, and challenge an inference the accessible evidence permits. The procedure is available for use; what another reader actually learns or carries into another inquiry remains to be documented.
 
 My present work is to **write the constructive argument while continuing to test it**, with each encounter contributing what its evidence can support. The [public roadmap](https://github.com/samharrelson/ecological-intentionality-research/blob/main/RESEARCH-ROADMAP.md) and [dated research history](how-the-inquiry-developed.md) document how the questions change.
+
+[^inquiry4husserl]: Edmund Husserl, *Ideas Pertaining to a Pure Phenomenology and to a Phenomenological Philosophy, Second Book: Studies in the Phenomenology of Constitution*, trans. Richard Rojcewicz and André Schuwer, Collected Works 3 (Dordrecht: Kluwer Academic Publishers, 1989), §59, 268 and n. 1. The application to my expected spring is mine.
 
 [^inquiry23theology]: Leonardo Boff, *Cry of the Earth, Cry of the Poor*, trans. Phillip Berryman (Orbis Books, 1997), ch. 9, “The Cosmic Christ,” especially “The Passion of the World and the Cosmic Christ” and “Resurrection: Revolutionizing Evolution”; Niels Henrik Gregersen, “Introduction,” in *Incarnation: On the Scope and Depth of Christology* (Fortress Press, 2015), 1–21, C3.1–C3.3 and concluding recipient-mode discussion. The account of communal formation is my constructive proposal.
 
